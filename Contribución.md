@@ -1,5 +1,3 @@
-# Contribución
-
 ## Para contribuir al proyecto:
 
 * Seguir las convenciones de código establecidas (leear archivo README).
