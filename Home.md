@@ -1,4 +1,4 @@
-# Bienvenido a la wiki del proyecto!
+# Bienvenido a la wiki del proyecto! [![Build Status](https://app.travis-ci.com/alexpardox/mercaproject.svg?token=aizmc6VpMNLFPLq9yrmN&branch=main)](https://app.travis-ci.com/alexpardox/mercaproject)
 
 Aquí encontrarás la información principal para MercaProject, que es como decidimos bautizar esta iniciativa.
 
