@@ -5,6 +5,6 @@ Aquí encontrarás la información principal para MercaProject, que es como deci
 _Recuerda utilizar el panel de navegación para ir a las diferentes páginas de la wiki_
 
 ### Te recomendamos revisar:
-
+[Manual de usuario](https://github.com/alexpardox/mercaproject/wiki/Manual-de-usuario-final)
 
 
